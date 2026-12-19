@@ -15,7 +15,7 @@ It is intended for **homebrew tools, launchers, and the Nintendo HOME menu**.
 ## ✅ What sys-icon CAN do
 
 - Override application **icons and names at runtime**
-- Works on **firmware 23.0.1 and under**
+- Works on **firmware 23.6.0 and under**
 - Works with **latest Atmosphère**
 - Changes are visible on the **Nintendo HOME menu**
 - Works with **homebrew launchers and tools**
